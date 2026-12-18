@@ -1,5 +1,7 @@
 # QuLSI – Quantized Local Superintelligence
 
+[![CI](https://github.com/StefanRohringer/QuLSI/actions/workflows/ci.yml/badge.svg)](https://github.com/StefanRohringer/QuLSI/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 QuLSI ist die Software einer KI-Box für zu Hause: ein persönlicher Assistent, der zu Hause läuft. Er hat ein Gedächtnis (Personen, Termine, Aufgaben, Projekte, Erinnerungen), sieht über Kameras, wo Dinge liegen, versteht Sprache und arbeitet mit Werkzeugen, deren Rechte er nicht selbst ändern kann. Kritische Aktionen wie „Mail senden“ oder „Tür öffnen“ laufen nur nach einem Tippen auf dem Handy.
 
 Das Sprachmodell ist austauschbar: **Bonsai ist nicht QuLSI.** Bonsai-27B ist das Standardmodell, aber QuLSI kennt nur die Namen aus `config/litellm.yaml`. Ein anderes Modell oder optional ein Cloud-Modell einzutragen ändert nichts am Rest.
